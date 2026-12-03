@@ -1,0 +1,57 @@
+Verified 13 SHA-256 entries. All seven Lean sources are frozen.
+Pinned dependency mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Pinned dependency plausible b7eb3304aeae834b12dda98993a37f6a41f6f0bb
+Pinned dependency LeanSearchClient 5f4d51b81cbd3f6b32b156bfad9056621a040404
+Pinned dependency importGraph 16f02aa7642864af59f1ff0e384a015994db9118
+Pinned dependency proofwidgets 4be2e3d5087eeb272cf5a8853b8f9dd025ef5957
+Pinned dependency aesop 3448c0bcc5ce01b2d1546e483ec3620e32df3d0e
+Pinned dependency Qq 92c15be17b7caf78c2ad767ec40f89052d908d81
+Pinned dependency batteries 4488d40d070b9700d4d5a6aa342f0d40c31b2a2d
+Pinned dependency Cli 6130a47896ce867c6a4a55373441e59e565bad0f
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Empty local output. LEAN_PATH contains only that output and pinned package libraries.
+[2026-12-03T01:06:01+00:00] Compiling QuadraticMask
+'CantorTransfers.Quadratic.next_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.phase_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.masked_words_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:07:40+00:00] Compiling QuadraticWords
+'CantorTransfers.Quadratic.physical_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.physical_quadratic_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:08:16+00:00] Compiling QuadraticLaw
+'CantorTransfers.Quadratic.point_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'_private.QuadraticLaw.0.CantorTransfers.Quadratic.split_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.actual_quadratic_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.actual_quadratic_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.fourth_power_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:09:05+00:00] Compiling BY511FourierTools
+'BanajiYu.two_copy_fourier_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanajiYu.close_pairs_le_rescaled_fourier_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanajiYu.close_pairs_le_fourier_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BanajiYu.close_pair_growth_of_lt_correlationDimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:10:02+00:00] Compiling BY511Regular
+'CantorTransfers.Quadratic.centered_grid_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.input_ball_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.input_ball_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:12:27+00:00] Compiling BY511Model
+'CantorTransfers.Quadratic.stationary_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.quadratic_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.no_quarter_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:12:59+00:00] Compiling BY511Endpoint
+CantorTransfers.Quadratic.question511_counterexample : Question511Witness inputLaw quadratic (logb 8 3)
+'CantorTransfers.Quadratic.input_correlation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CantorTransfers.Quadratic.question511_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+[2026-12-03T01:13:32+00:00] Checking the compiled endpoint with the Lean kernel
+replaying BY511Endpoint
+depth 3: 2916 exact endpoint pairs, one prefix per centered ball; displaced ball meets [0, 1]
+depth 4: 26244 exact endpoint pairs, one prefix per centered ball; displaced ball meets [0, 1]
+s = log(3)/log(8) = 0.528320833574
+Fourier fourth-power growth ratio = 16384/6561
+base=8 linear=+1 n=1 tail=5 raw=729 phases=724 real=0.4428037802 exact_histogram=pass
+base=8 linear=+1 n=2 tail=5 raw=2187 phases=2137 real=0.2452595710 exact_histogram=pass
+base=8 linear=+1 n=3 tail=5 raw=6561 phases=6106 real=0.1358516614 exact_histogram=pass
+base=8 linear=+1 n=4 tail=5 raw=19683 phases=15583 real=0.0754885199 exact_histogram=pass
+base=8 linear=+1 n=5 tail=5 raw=59049 phases=22144 real=0.0521871955 exact_histogram=pass
+base=8 linear=-1 n=3 tail=6 raw=19683 phases=19228 real=0.1358448314 exact_histogram=pass
+base=9 linear=+1 n=3 tail=4 raw=2187 phases=1732 real=0.2116408406 exact_histogram=pass
+complete raw words checked=110079; missing-cross, alternate-sign, base-nine and negative-base-five-mask controls passed
+[2026-12-03T01:14:36+00:00] PASS. Seven modules, endpoint axiom audit, kernel replay and both controls.

@@ -1,0 +1,12 @@
+name = "by511"
+defaultTargets = ["BY511Proof"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "BY511Proof"
+roots = ["QuadraticMask", "QuadraticWords", "QuadraticLaw", "BY511FourierTools", "BY511Regular", "BY511Model", "BY511Endpoint"]
